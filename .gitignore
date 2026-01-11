@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+venv/
+.vscode/
+index/
+kozmanov_v*.json
+data/pdfs/
